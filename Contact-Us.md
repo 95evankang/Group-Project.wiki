@@ -2,7 +2,7 @@
 
 ### Jade Kimbrough
 * [GitHub](https://github.com/j-kimbrough)
-* [Linkedin
+* [Linkedin](linkedin.com/in/jade-k-a2828a168)
 ### Tom Ho
 
 ### Larry Try
