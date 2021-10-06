@@ -6,3 +6,4 @@
 
 [Home](https://github.com/95evankang/Group-Project/wiki)
 
+[Contact Us] (https://github.com/95evankang/Group-Project/wiki/Contact-Us)
