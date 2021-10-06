@@ -4,3 +4,5 @@
 
 [Table of Contents](https://github.com/95evankang/Group-Project/wiki/Table-of-Content)
 
+[Home](https://github.com/95evankang/Group-Project/wiki)
+
