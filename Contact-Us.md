@@ -6,6 +6,7 @@
 ### Tom Ho
 
 ### Larry Try
+*[Github](https://github.com/larrytryhard)
 
 ### Wendy Salinas-Reyes
 * [Github](https://github.com/wendy3salinas)
