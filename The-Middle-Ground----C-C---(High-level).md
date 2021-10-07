@@ -8,7 +8,7 @@ Object-Oriented programs' essence is about creating objects that contain both da
 Helps to provide an accessible structure for programs, making its use more user-friendly. Keeps code C++ (DRY) "Don't Repeat Yourself", keeping code easier to debug, modify and maintain. And therefore saves memory space and preventing excessive memory from being used.  
 
 
-##Class and Objects
+### Class and Objects
 <p>The Two main aspects of OOP or (Object-Oriented Programming) are To summarize, when single objects are made they obtain all variables and functions from that class. A template for Objects is the class, while the object is an instance of a class.</p>
 <a href="https://ibb.co/Sy2qpHW"><img src="https://i.ibb.co/mTmQ7d1/Classes.png" alt="Classes" border="0" /></a>
 
