@@ -11,6 +11,7 @@
 * https://www.computerhope.com/jargon/m/machlang.htm 
 * https://www.coursereport.com/blog/a-guide-to-low-level-programming-for-beginners 
 * https://programmerbay.com/difference-between-high-level-language-and-low-level-language/
+* https://data-flair.training/blogs/advantages-and-disadvantages-of-cpp/
 
 ***
 
