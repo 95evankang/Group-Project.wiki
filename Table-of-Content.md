@@ -6,6 +6,10 @@
 
 ***
 
-#### [Home](https://github.com/95evankang/Group-Project/wiki)
-#### [Sources](https://github.com/95evankang/Group-Project/wiki/Resources)
+[Home](https://github.com/95evankang/Group-Project/wiki)
+
+[Contact Us](https://github.com/95evankang/Group-Project/wiki/Contact-us
+
+[Sources](https://github.com/95evankang/Group-Project/wiki/Resources)
+
 
