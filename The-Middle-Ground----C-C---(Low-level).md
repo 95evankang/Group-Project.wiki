@@ -8,6 +8,9 @@ Let's start off by understanding that low-level languages are known as programmi
 
 C/C++ are also considered low-level languages because the languages do not have automatic memory management. Any language that has memory management or garbage collection being done for you, which is now most languages, is considered “high level.”  In C programming you have to do the cleaning up yourself. 
 
+“C is one of the most powerful “modern” programming language, in that it allows direct access to memory and many “low level” computer operations. C source code is compiled into stand-a-lone executable programs. C is sometimes criticized because it assumes the “programmer is always right” and allows many “questionable” programming practices.”
+
+**James de St. Germain – University of Utah – The C Language – [why do we use C?](https://www.cs.utah.edu/~germain/PPS/Topics/C_Language/the_C_language.html)**
 ***
 
 ##### To see more information on Low-level please go to our [Low-Level Languages Page](https://github.com/95evankang/Group-Project/wiki/Page-3).
