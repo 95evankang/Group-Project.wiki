@@ -11,3 +11,8 @@
 ### Wendy Salinas-Reyes
 * [Github](https://github.com/wendy3salinas)
 
+
+***
+[Home](https://github.com/95evankang/Group-Project/wiki)
+[Table of Contents]
+[Resources]
