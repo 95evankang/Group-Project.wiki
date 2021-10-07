@@ -20,6 +20,13 @@ C/C++ are also considered low-level languages because the languages do not have 
 
 If it was possible, to classify the two languages in their own category that would define them as either a *middle* or *intermediary* language would fit them much better than being high or low. They have aspects that fall into either category. Though they are not truly one or the other. Depending on the person you speak to is how the two are classified. Many would say that classifying the two as high-level languages would be "almost laughable" because they have such low-level aspects to them compared to our modern-day high-level languages. No matter the level these languages are still useful in whatever way they are being used to coders still today.
 
+*“Though C is simple it is one of the most powerful languages ever created.  Considering it was created over 40 years ago, it is still used heavily and is usually in the top 5 or 10 most popular and most widely programming languages in the world.*
+
+*Learning C can actually make you a better programming in other languages like C++, Java, or C# by equipping you with a mental model of what the computer is actually doing when you run your programs.”*
+
+**Tim Buchalka and Jason Fedin @ Udemy – [C Programming For Beginners – Master the C Language](https://www.udemy.com/course/c-programming-for-beginners-/)**
+
+
 ***
 [Home](https://github.com/95evankang/Group-Project/wiki)
 
