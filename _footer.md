@@ -6,4 +6,4 @@ Page 3 Written By: Larry Try
 
 Page 4 Written By: Evan Kang
 
-Page 5 Written By: Jade Kimbrough
+The Middle Ground - C/C++ (Low-level) Written By: Jade Kimbrough
