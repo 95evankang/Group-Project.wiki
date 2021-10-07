@@ -2,10 +2,11 @@
 
 C/C++ is considered both high and low-level languages. This is because the languages can perform complicated data structures and local variables and functions; you'd find a "high"-level language performing and still have it translated into pure assembly language. With that in mind, I would like to introduce the side of the language that makes it a low-level language. 
 
+### Low-level aspects to C/C++
 
 I want to start off by saying that low-level languages are known as programming languages that provide almost no abstraction of programming concepts and in the most basic of words is like writing the actual instructions for the machine. C/C++ is sometimes known as *middle-level* languages. This is because they provide very few abstractions that affect the efficiency of the coding process. Which intern, ​​allows programmers to use complex functionality without having to write overly complex code that would be normally required for machine code. This kind of attribute is why the language coding is considered a lower-level language with code that needs some abstractions to make it more readable and maintainable.
 
-
+##### To see more information on Low-level please go to our [Low-Level Languages Page]().
 C/C++ are also considered low-level languages because the languages do not have automatic memory management. Any language that has memory management or garbage collection being done for you, which is now most languages, is considered “high level.”  In C programming you have to do the cleaning up yourself. 
 
 If it was possible, to classify the two languages in their own category that would define them as either a *middle* or *intermediary* language would fit them much better than being high or low. They have aspects that fall into either category. Though they are not truly one or the other. Depending on the person you speak to is how the two are classified. Many would say that classifying the two as high-level languages would be "almost laughable" because they have such low-level aspects to them compared to our modern-day high-level languages. No matter the level these languages are still useful in whatever way they are being used to coders still today.
