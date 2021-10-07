@@ -11,7 +11,7 @@ Helps to provide an accessible structure for programs, making its use more user-
 
 The Two main aspects of OOP or (Object-Oriented Programming) are Class and Objects
 To summarize, when single objects are made they obtain all variables and functions from that class. A template for Objects is the class, while the object is an instance of a class.
-![[Class and Object]](https://docs.google.com/drawings/d/1sJksDpD9I0yO3BB3MR096w2KsD2nXeOnTz-1tqwZuAc/edit?usp=sharing)
+![[Class and Object]](C:\Users\IAmCaptainHook\Desktop\Classes.jpg)
 
 
 
