@@ -18,7 +18,7 @@ C/C++ are also considered low-level languages because the languages do not have 
 ##### To see more information on Low-level please go to our [Low-Level Languages Page](https://github.com/95evankang/Group-Project/wiki/Page-3).
 
 ***
-### Give C/C++ its own language level
+### C/C++ The Middle-level Languages
 
 If it was possible, to classify the two languages in their own category that would define them as either a *middle* or *intermediary* language would fit them much better than being high or low. They have aspects that fall into either category. Though they are not truly one or the other. Depending on the person you speak to is how the two are classified. Many would say that classifying the two as high-level languages would be "almost laughable" because they have such low-level aspects to them compared to our modern-day high-level languages. No matter the level these languages are still useful in whatever way they are being used to coders still today.
 
