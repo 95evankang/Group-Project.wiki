@@ -12,7 +12,7 @@ Helps to provide an accessible structure for programs, making its use more user-
 <p>The Two main aspects of OOP or (Object-Oriented Programming) are To summarize, when single objects are made they obtain all variables and functions from that class. A template for Objects is the class, while the object is an instance of a class.</p>
 <a href="https://ibb.co/Sy2qpHW"><img src="https://i.ibb.co/mTmQ7d1/Classes.png" alt="Classes" border="0" /></a>
 
-##User-Friendly Interface and Flexibility
+## User-Friendly Interface and Flexibility
 
 
 
