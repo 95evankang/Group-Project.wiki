@@ -1,5 +1,5 @@
 ## The Middle Ground - Why C/C++ is Considered a Low-level Language
-![C++](https://en.wikipedia.org/wiki/C%2B%2B#/media/File:ISO_C++_Logo.svg)
+![C++](https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg)
 ### Brief Intro to C/C++
 
 C/C++ are both considered high and low-level languages. This is because the languages can perform complicated data structures and local variables and functions, you'd find a "high"-level language performing and still have it translated into pure assembly language. C and C++ are
