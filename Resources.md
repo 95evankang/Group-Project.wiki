@@ -1,6 +1,16 @@
-* Link 1
-* link 2
-* link 3
+### Page 1 Resources
+
+### Page 2 Resources
+
+### Page 3 Resources
+
+### Page 4 Resources
+
+### [The Middle Ground - Why C/C++ (Low Level) Resources](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(Low-level))
+* https://www.computerhope.com/jargon/l/lowlangu.htm 
+* https://www.computerhope.com/jargon/m/machlang.htm 
+* https://www.coursereport.com/blog/a-guide-to-low-level-programming-for-beginners 
+* https://programmerbay.com/difference-between-high-level-language-and-low-level-language/
 
 ***
 
