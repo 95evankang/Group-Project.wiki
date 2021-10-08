@@ -4,6 +4,6 @@ Page 2 Written By: Wendy Salinas-Reyes
 
 Page 3 Written By: Larry Try
 
-Page 4 Written By: Evan Kang
+The Middle Ground - C/C++ (High-level) Written By: Evan Kang
 
 The Middle Ground - C/C++ (Low-level) Written By: Jade Kimbrough
