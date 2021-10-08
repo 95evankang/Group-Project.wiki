@@ -2,7 +2,7 @@
 
 <img src="https://github.com/95evankang/Group-Project/blob/main/ISO_C%2B%2B_Logo.svg" alt="alt text"  align="right" width=200>
 
-### Brief Intro to C/C++
+### Summary of C/C++
 
 C/C++ are both considered high and low-level languages. This is because the languages can perform complicated data structures and local variables and functions, you'd find a "high"-level language performing and still have it translated into pure assembly language. C and C++ are
 closely associated with one another. C is a procedural language, which means it is closely related to machine language, which intern allows C++ to have a low level of code manipulation at a certain level. Also, C++ gives the programmer the provision of total control over memory management. Virtually, every error-free C program is a valid C++ program. 
