@@ -20,7 +20,8 @@ Helps to provide an accessible structure for programs, making its use more user-
 The Two main aspects of OOP or (Object-Oriented Programming) are Classes and Objects. To summarize, when single objects are made they obtain all variables and functions from that class. A template for Objects is the Class, while the object is an instance of a class.
 | Classes  | Objects |
 | ------------- | ------------- |
-| Jedi Masters  | Plo Koon Sifo Dyas |
+| Jedi Masters  | Plo Koon      |
+                |Sifo Dyas      |
 
 | Jedi Knights  | Content Cell  |
 
