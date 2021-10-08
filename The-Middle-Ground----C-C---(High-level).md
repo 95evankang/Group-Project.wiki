@@ -20,8 +20,8 @@ Helps to provide an accessible structure for programs, making its use more user-
 The Two main aspects of OOP or (Object-Oriented Programming) are Classes and Objects. To summarize, when single objects are made they obtain all variables and functions from that class. A template for Objects is the Class, while the object is an instance of a class.
 | Classes  | Objects |
 | ------------- | ------------- |
-| Jedi Masters  | Plo Koon
-Sifo Dyas      |               
+| Jedi Masters  | Plo Koon   
+                  Sifo Dyas     |               
 | Jedi Knights  | Content Cell  |
 
 Being a multi-paradigm language, meaning it supports similar procedural programs which are (Low-Level Languages). While also being compatible with OOPs (Object-Oriented Programmings).  Allowing a code to combat a problem with an array of possible solutions. Categorizing C++ as one of the stronger and complex languages out there. Being closer to human language, and because of a very strong abstraction. Code written in this format is easier to read, write and maintain. Also gives the user tools to rely on such as objects, functions, or garbage collection. In C++ managing memory is completed by the usage of commands like new, delete. Using 'new' memory, therefore, is allocated from the heap. After it is used, the memory must be cleared using the 'delete command.
