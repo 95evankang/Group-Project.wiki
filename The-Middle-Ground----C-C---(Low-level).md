@@ -13,7 +13,9 @@ C/C++ are also considered low-level languages because the languages do not have 
 
 *“C is one of the most powerful “modern” programming language, in that it allows direct access to memory and many “low level” computer operations. C source code is compiled into stand-a-lone executable programs. C is sometimes criticized because it assumes the “programmer is always right” and allows many “questionable” programming practices.”*
 
-**James de St. Germain – University of Utah – The C Language – <p><a href="https://www.cs.utah.edu/~germain/PPS/Topics/C_Language/the_C_language.html/""target="_blank>why do we use C?</a></P>**
+**James de St. Germain – University of Utah – The C Language –**
+<p><ahref="https://www.cs.utah.edu/~germain/PPS/Topics/C_Language/the_C_language.html/"target="_blank">why do we use C?</a> </p>
+
 ***
 
 ##### To see more information on Low-level please go to our [Low-Level Languages Page](https://github.com/95evankang/Group-Project/wiki/Page-3).
@@ -38,3 +40,7 @@ If it was possible, to classify the two languages in a category that would defin
 [Resources](https://github.com/95evankang/Group-Project/wiki/Resources)
 
 [Contact Us](https://github.com/95evankang/Group-Project/wiki/Contact-Us)
+
+
+***
+[Why do we use C?](https://www.cs.utah.edu/~germain/PPS/Topics/C_Language/the_C_language.html/)
