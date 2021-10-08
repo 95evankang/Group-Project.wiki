@@ -13,8 +13,8 @@ C/C++ are also considered low-level languages because the languages do not have 
 
 *“C is one of the most powerful “modern” programming language, in that it allows direct access to memory and many “low level” computer operations. C source code is compiled into stand-a-lone executable programs. C is sometimes criticized because it assumes the “programmer is always right” and allows many “questionable” programming practices.”*
 
-**James de St. Germain – University of Utah – The C Language –**
-<p><ahref="https://www.cs.utah.edu/~germain/PPS/Topics/C_Language/the_C_language.html/"target="_blank">why do we use C?</a> </p>
+James de St. Germain – University of Utah – The C Language –
+<p><a href="https://www.cs.utah.edu/~germain/PPS/Topics/C_Language/the_C_language.html/"target=" _blank">Why do we use C?</a> </p>
 
 ***
 
@@ -29,7 +29,8 @@ If it was possible, to classify the two languages in a category that would defin
 
 *Learning C can actually make you better at programming in other languages like C++, Java, or C# by equipping you with a mental model of what the computer is actually doing when you run your programs.”*
 
-**Tim Buchalka and Jason Fedin @ Udemy – [C Programming For Beginners – Master the C Language](https://www.udemy.com/course/c-programming-for-beginners-/)**
+**Tim Buchalka and Jason Fedin @ Udemy – 
+<p><a href="https://www.udemy.com/course/c-programming-for-beginners-/"target="_blank">C Programming For Beginners – Master the C Language</a><p>
 
 
 ***
@@ -41,6 +42,3 @@ If it was possible, to classify the two languages in a category that would defin
 
 [Contact Us](https://github.com/95evankang/Group-Project/wiki/Contact-Us)
 
-
-***
-[Why do we use C?](https://www.cs.utah.edu/~germain/PPS/Topics/C_Language/the_C_language.html/)
