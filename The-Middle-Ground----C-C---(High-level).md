@@ -16,12 +16,11 @@ Helps to provide an accessible structure for programs, making its use more user-
 
 ### Class and Objects
 <p>The Two main aspects of OOP or (Object-Oriented Programming) are Classes and Objects. To summarize, when single objects are made they obtain all variables and functions from that class. A template for Objects is the Class, while the object is an instance of a class.</p>
-Classes                    | 
-Jedi Masters | Jedi Knights
+Classes | Objects
 ------------ | -------------
-Objects                    | 
-Plo Koon | Barriss Offee
-Sifo Dyas | Anakin Skywalker..
+Jedi Masters | Plo Koon   -   Sifo Dyas
+
+Jedi Knights | Barriss Offee    -   Anakin Skywalker
 
 ## User-Friendly Interface and Flexibility
 
