@@ -1,4 +1,5 @@
-###  [Evan Kang ](https://github.com/95evankang)
+### Evan Kang
+* [Github](https://github.com/95evankang)
 
 ### Jade Kimbrough
 * [GitHub](https://github.com/j-kimbrough)
