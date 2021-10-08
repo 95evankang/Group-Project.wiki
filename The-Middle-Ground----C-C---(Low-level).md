@@ -31,7 +31,7 @@ If it was possible, to classify the two languages in a category that would defin
 
 *Learning C can actually make you better at programming in other languages like C++, Java, or C# by equipping you with a mental model of what the computer is actually doing when you run your programs.”*
 
-**Tim Buchalka and Jason Fedin @ Udemy – 
+Tim Buchalka and Jason Fedin @ Udemy – 
 <p><a href="https://www.udemy.com/course/c-programming-for-beginners-/"target="_blank">C Programming For Beginners – Master the C Language</a><p>
 
 
