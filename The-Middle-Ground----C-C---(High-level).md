@@ -7,6 +7,10 @@ Contains OOP (Object-Oriented Programming)
 Object-Oriented programs' essence is about creating objects that contain both data and functions while Procedural programming writing functions that execute on the data. 
 Helps to provide an accessible structure for programs, making its use more user-friendly. Keeps code C++ (DRY) "Don't Repeat Yourself", keeping code easier to debug, modify and maintain. And therefore saves memory space and preventing excessive memory from being used.  
 
+***
+##### To see more information on High-level languages please go to our [High-level Languages Page](https://github.com/95evankang/Group-Project/wiki/Page-2).
+***
+
 
 ### Class and Objects
 <p>The Two main aspects of OOP or (Object-Oriented Programming) are Classes and Objects. To summarize, when single objects are made they obtain all variables and functions from that class. A template for Objects is the Class, while the object is an instance of a class.</p>
