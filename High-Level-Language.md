@@ -1,7 +1,7 @@
 
 # What is a high level language?
 
-The first high level languages were developed during the mid 1900's, but before then there were only low level languages as we now know them. Since then, dozens more have become available for developers to use. Some of the different types of high level languages used nowadays are python, Fortran, pascal, Java, Pearl, and Ruby. 
+The first high level languages were developed during the mid 1900's, but before then there were only [Low Level Languages](https://github.com/95evankang/Group-Project/wiki/Page-3) as we now know them. Since then, dozens more have become available for developers to use. Some of the different types of high level languages used nowadays are python, Fortran, pascal, Java, Pearl, and Ruby. 
 
 ## Pros
 
