@@ -1,6 +1,6 @@
-<img src="https://github.com/95evankang/Group-Project/blob/main/imgbin_computer-programming-types-and-programming-languages-computer-software-png.png" alt="alt text" align="right" width=180>
+<img src="https://github.com/95evankang/Group-Project/blob/main/Untitled-Artwork%20(2).png" alt="alt text" align="right" width=300>
  
-Welcome to the Group-Project wiki!
+### Welcome to the Group-Project wiki!
 
 
 
