@@ -1,4 +1,19 @@
 
+What is a high level language?
+
+The first high level languages were developed during the mid 1900's, but before then there were only low level languages as we now know them. Since then, dozens more have become available for developers to use. Some of the different types of high level languages used nowadays are python, Fortran, pascal, Java, Pearl, and Ruby. 
+
+Pros
+
+A high level language (HLL) is written similarly to human language that can include english making it easier for programmers to understand and write code. These languages are mostly used by programmers to write software and is an easy place to debug and find errors because of how readable it is. Debugging is the process of removing errors within software code that may cause a program to malfunction. High level programming languages are more accessible to different computer types and are also extremely portable and can run on different platforms.
+
+Cons
+
+Programs written in high level language also known as the source code cannot communicate directly with the hardware, therefore it must be translated using an interpreter/compiler. High level language must be compiled into a machine for it to understand, which is why one line of code can be translated into many different lines of machine words. Oftentimes high level code can become slow because of the many layers of code before reaching the actual hardware.
+
+
+
+
 
 ***
 [Home](https://github.com/95evankang/Group-Project/wiki)
