@@ -1,6 +1,10 @@
 ### Page 1 Resources
 
-### Page 2 Resources
+### [High Level Language Resources](https://github.com/95evankang/Group-Project/wiki/High-Level-Language)
+* https://www.codesansar.com/computer-basics/high-level-language.htm
+* https://www.webopedia.com/definitions/high-level-language/
+* https://www.educba.com/high-level-languages-vs-low-level-languages/
+* https://www.computerscience.gcse.guru/theory/high-low-level-languages
 
 ### Page 3 Resources
 
