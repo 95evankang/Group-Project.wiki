@@ -5,7 +5,7 @@ The first high level languages were developed during the mid 1900's, but before 
 
 ## Pros
 
-A high level language (HLL) is written similarly to human language that can include english making it easier for programmers to understand and write code. These languages are mostly used by programmers to write software and is an easy place to debug and find errors because of how readable it is. Debugging is the process of removing errors within software code that may cause a program to malfunction. High level programming languages are more accessible to different computer types and are also extremely portable and can run on different platforms.
+A high level language (HLL) is written similarly to human language that can include English making it easier for programmers to understand and write code. These languages are mostly used by programmers to write software and is an easy place to debug and find errors because of how readable it is. Debugging is the process of removing errors within software code that may cause a program to malfunction. High level programming languages are more accessible to different computer types and are also extremely portable and can run on different platforms.
 
 ### Cons
 
