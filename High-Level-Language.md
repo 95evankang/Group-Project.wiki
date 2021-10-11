@@ -16,8 +16,8 @@ Programs written in high level language also known as the source code cannot com
 
 Pros | Cons
 ------------ | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+Content | Content
+Content | Content
 
 
 
