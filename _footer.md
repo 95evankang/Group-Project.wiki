@@ -1,6 +1,6 @@
 Page 1 Written By: Tom Ho
  
-Page 2 Written By: Wendy Salinas-Reyes
+High-level Languages Written By: Wendy Salinas-Reyes
 
 Page 3 Written By: Larry Try
 
