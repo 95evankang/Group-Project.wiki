@@ -1,3 +1,5 @@
+<img src="https://github.com/95evankang/Group-Project/blob/main/Low-Level.png" alt="alt text" align="right" width=400>
+
 ## What is a low-level language?
 
 Low-level language is a programming language that has basic instructions that the computer can recognize. Low-level language is more complex and not human-readable, being more similar to machine instructions. The benefit of Low-Level language is that it allows for software programs written in High-level language to be understood by the computer after it is compiled.  Two types of low-level language are machine language and assembly language.
