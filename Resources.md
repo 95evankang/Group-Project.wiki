@@ -10,6 +10,14 @@
 
 ### [The Middle Ground - Why C/C++ (High level) Resources](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(High-level))
 
+*https://techterms.com/definition/cplusplus 
+*https://techterms.com/definition/high-level_language 
+*https://tekslate.com/c-explain-advantages-disadvantages
+*https://www.w3schools.com/cpp/cpp_oop.asp 
+*https://medium.com/sololearn/reasons-to-love-c-11c7c2f23d88 
+*https://www.educba.com/c-plus-plus-garbage-collection/ 
+
+
 ### [The Middle Ground - Why C/C++ (Low Level) Resources](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(Low-level))
 * https://www.computerhope.com/jargon/l/lowlangu.htm 
 * https://www.computerhope.com/jargon/m/machlang.htm 
