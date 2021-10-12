@@ -7,12 +7,12 @@
 * https://www.computerscience.gcse.guru/theory/high-low-level-languages
 
 ### [Low Level Resources](https://github.com/95evankang/Group-Project/wiki/Low-Level-Language)
-*https://www.computerhope.com/jargon/l/lowlangu.htm
-*https://www.computerhope.com/jargon/m/machlang.htm
-*https://www.computerhope.com/jargon/a/al.htm
-*https://techterms.com/definition/low-level_language
-*https://techterms.com/definition/assembly_language
-*https://techterms.com/definition/machine_language
+* https://www.computerhope.com/jargon/l/lowlangu.htm
+* https://www.computerhope.com/jargon/m/machlang.htm
+* https://www.computerhope.com/jargon/a/al.htm
+* https://techterms.com/definition/low-level_language
+* https://techterms.com/definition/assembly_language
+* https://techterms.com/definition/machine_language
 
 ### [The Middle Ground - Why C/C++ (High level) Resources](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(High-level))
 
