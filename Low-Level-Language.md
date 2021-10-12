@@ -1,4 +1,4 @@
-<img src="https://github.com/95evankang/Group-Project/blob/main/Low-Level.png" alt="alt text" align="right" width=400>
+<img src="https://github.com/95evankang/Group-Project/blob/main/Low-Level%20(1).png" alt="alt text" align="right" width=350>
 
 ## What is a low-level language?
 
