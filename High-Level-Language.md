@@ -21,7 +21,7 @@ Pros | Cons
 Easier to debug| slower than low-level
 Machine Independent| Lacks storage
 
-Those these are the main two categories coding programs will usually fall into, either high or low level language. There are some that do not fall into one or the other. This is the c language, to learn about why this language could fit into either one visit the [The-Middle-Ground CC(High-level)](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(High-level))
+The main two categories coding programs will usually fall into is either high or low level language. There are some that do not fall into one or the other. This is the c language, to learn about why this language could fit into either one visit the [The-Middle-Ground CC(High-level)](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(High-level)) and [The-Middle-Ground C C (Low-level)](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(Low-level)) pages.
 
 
 ***
