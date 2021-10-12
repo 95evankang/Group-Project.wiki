@@ -8,7 +8,7 @@
 
 ### Page 3 Resources
 
-### Page 4 Resources
+### [The Middle Ground - Why C/C++ (High level) Resources](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(High-level))
 
 ### [The Middle Ground - Why C/C++ (Low Level) Resources](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(Low-level))
 * https://www.computerhope.com/jargon/l/lowlangu.htm 
