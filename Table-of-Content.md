@@ -1,4 +1,4 @@
-#### [Page 1](https://github.com/95evankang/Group-Project/wiki/page-1)
+#### [High-Level v.s Low-Level Languages](https://github.com/95evankang/Group-Project/wiki/High-Level-v.s.-Low-Level-Languages)
 #### [High-level Language](https://github.com/95evankang/Group-Project/wiki/High-Level-Language)
 #### [Low-level Language](https://github.com/95evankang/Group-Project/wiki/Low-Level-Language)
 #### [The Middle Ground  - C/C++ (High-level) ](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(High-level))
