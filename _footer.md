@@ -1,8 +1,8 @@
 Page 1 Written By: Tom Ho
  
-High-level Languages Written By: Wendy Salinas-Reyes
+High-level Language Written By: Wendy Salinas-Reyes
 
-Page 3 Written By: Larry Try
+Low-level Language Written By: Larry Try
 
 The Middle Ground - C/C++ (High-level) Written By: Evan Kang
 
