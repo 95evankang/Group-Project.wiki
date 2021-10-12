@@ -6,7 +6,7 @@
 * https://www.educba.com/high-level-languages-vs-low-level-languages/
 * https://www.computerscience.gcse.guru/theory/high-low-level-languages
 
-### Page 3 Resources
+### [Low Level Resources]
 
 ### [The Middle Ground - Why C/C++ (High level) Resources](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(High-level))
 
