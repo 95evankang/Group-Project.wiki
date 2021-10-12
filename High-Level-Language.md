@@ -17,9 +17,9 @@ Programs written in high-level language also known as the source code cannot com
 
 Pros | Cons
 ------------ | -------------
-Content | Content
-Content | Content
-
+ Easy to Read/write | Needs translator
+Easier to debug| slower than low-level
+Machine Independent| Lacks storage
 
 
 
