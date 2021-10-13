@@ -1,4 +1,4 @@
-Page 1 Written By: Tom Ho
+High-Level v.s. Low-Level Languages Written By: Tom Ho
  
 High-level Language Written By: Wendy Salinas-Reyes
 
