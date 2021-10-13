@@ -1,4 +1,12 @@
-### Page 1 Resources
+### [High-Level v.s. Low-Level Languages Resources](https://github.com/95evankang/Group-Project/wiki/High-Level-v.s.-Low-Level-Languages)
+* https://isaaccomputerscience.org/topics/programming_languages?examBoard=all&stage=all
+* https://isaaccomputerscience.org/concepts/sys_proglang_high_level?examBoard=all&stage=all&topic=programming_languages
+* https://www.computerscience.gcse.guru/theory/high-low-level-languages
+* https://isaaccomputerscience.org/concepts/sys_proglang_adv_dis?examBoard=all&stage=all&topic=programming_languages
+* https://isaaccomputerscience.org/concepts/sys_proglang_adv_dis?examBoard=all&stage=all&topic=programming_languages
+* https://www.w3schools.in/difference-between-high-level-language-and-low-level-language/
+* https://www.codecademy.com/resources/blog/what-is-javascript-used-for/
+
 
 ### [High Level Language Resources](https://github.com/95evankang/Group-Project/wiki/High-Level-Language)
 * https://www.codesansar.com/computer-basics/high-level-language.htm
