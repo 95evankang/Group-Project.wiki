@@ -4,7 +4,7 @@ There are many forms of coding language, and the common ones are put into two di
 
 ## Low-Level Language
 
-Let's begin with low-level language. This level of coding is considered more difficult to understand due to it being more specific to the architecture and hardware of a computer (non-transferable). It's also considered closer to the native language of a computer (binary), which contributes to the difficulty of understanding it.
+Let's begin with low-level language, this level of coding is considered more difficult to understand due to it being more specific to the architecture and hardware of a computer (non-transferable). It's also considered closer to the native language of a computer (binary), which contributes to the difficulty of understanding it.
 
 <img src="https://i.stack.imgur.com/POnAZ.png" alt="alt text" align="right" width=400 height=250>
 
