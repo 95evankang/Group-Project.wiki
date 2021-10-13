@@ -5,7 +5,7 @@
 * [GitHub](https://github.com/j-kimbrough)
 * [Linkedin](linkedin.com/in/jade-k-a2828a168)
 ### Tom Ho
-
+* [GitHub](https://github.com/T-vho)
 ### Larry Try
 * [Github](https://github.com/larrytryhard)
 
