@@ -13,7 +13,7 @@ When we think of the work of a software developer or engineer we usually think o
 
 An example of a high-level language is Javascript. A known use for javascript is front-end development- building a website. Javascript gave more options to front-end developers allowing them to add animations and drop-down menus to sites. For more information check out our **[High-Level Language page](https://github.com/95evankang/Group-Project/wiki/High-Level-Language)** .
 
-##Grey Area
+## Grey Area
 
 Though there are distinct differences between high and low-level languages there are still certain types of coding that would be considered one or the other. An example of this would be C/C++ if you would like to hear more about this check out [The Middle Ground C C (High level)](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(High-level)) or [The Middle Ground C C (Low level)](https://github.com/95evankang/Group-Project/wiki/The-Middle-Ground----C-C---(Low-level)).
 
