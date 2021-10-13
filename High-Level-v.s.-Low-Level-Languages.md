@@ -6,12 +6,12 @@ There are many forms of coding language, and the common ones are put into two di
 
 Let's begin with low-level language. This level of coding is considered more difficult to understand due to it being more specific to the architecture and hardware of a computer (non-transferable). It's also considered closer to the native language of a computer (binary), which contributes to the difficulty of understanding it.
 
-An example of a low-level language would be assembly code. Assembly code is not so commonly used, though developers will make use of it for specialist hardware, for instance, computer drivers. For more information check out our **[Low-Level Language](https://github.com/95evankang/Group-Project/wiki/Low-Level-Language page)**.
+An example of a low-level language would be assembly code. Assembly code is not so commonly used, though developers will make use of it for specialist hardware, for instance, computer drivers. For more information check out our **[Low-Level Language](https://github.com/95evankang/Group-Project/wiki/Low-Level-Language page)** .
 
 ## High-Level Language
 When we think of the work of a software developer or engineer we usually think of high-level language. A high-level language is a form of coding that resembles human speech making it much easier to understand and allows developers to concentrate on problem-solving. Also, unlike low-level language, knowledge of a specific piece of hardware is not required for high-level languages, and it's transferable from one device to another. 
 
-An example of a high-level language is Javascript. A known use for javascript is front-end development- building a website. Javascript gave more options to front-end developers allowing them to add animations and drop-down menus to sites. For more information check out our **[High-Level Language page](https://github.com/95evankang/Group-Project/wiki/High-Level-Language**.
+An example of a high-level language is Javascript. A known use for javascript is front-end development- building a website. Javascript gave more options to front-end developers allowing them to add animations and drop-down menus to sites. For more information check out our **[High-Level Language page](https://github.com/95evankang/Group-Project/wiki/High-Level-Language)** .
 
 
 
