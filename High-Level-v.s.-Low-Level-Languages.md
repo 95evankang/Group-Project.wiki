@@ -1,4 +1,4 @@
-# What is High and Low-Level Language?
+## What is High and Low-Level Language?
 
 
 There are many forms of coding language, and the common ones are put into two different groups high and low-level language. But what are high and low-level languages, and what's the difference?
