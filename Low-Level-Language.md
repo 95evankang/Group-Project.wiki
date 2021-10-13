@@ -7,7 +7,7 @@ Low-level language is a programming language that has basic instructions that th
 
 ## Machine Language 
 
-<img src="https://github.com/95evankang/Group-Project/blob/main/Low-Level%20(1).png" alt="alt text" align="right" width=300>
+<img src="https://github.com/95evankang/Group-Project/blob/main/Low-Level%20(1).png" alt="alt text" align="right" width=350>
 
 Machine Language, also called machine code, is mostly represented by binary digits, being ones, and zeros, but may also be shown in hexadecimal values. Machine language is the only language understood by the computer, in order for the computer to understand the high-level language of computer programs, the program code must go through a compiler which converts into machine language. The output of this machine language is sent to the operating system or applications allowing for the code to be displayed visually whether it be typing, a picture, or a video there is a multitude of program codes turned into machine code in every action and pixel. The machine language for a specific program can vary depending on the operating system, which controls how the compiler writes programs into machine language 
 
